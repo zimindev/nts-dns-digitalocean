@@ -1,1 +1,6 @@
 # nts-dns-digitalocean
+bash```
+ns1.digitalocean.com
+ns2.digitalocean.com
+ns3.digitalocean.com
+```
